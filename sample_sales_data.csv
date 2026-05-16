@@ -1,0 +1,16 @@
+Product Name,Category,Unit Price (USD),Q1 Revenue,Q2 Revenue,Q3 Revenue,Q4 Revenue,Total Annual Revenue,Units Sold,Region,Sales Rep,Deal Stage
+Enterprise CRM Suite,Software,12000,450000,520000,610000,580000,2160000,180,North America,Sarah Chen,Closed Won
+DataVault Pro,Data Management,8500,320000,380000,410000,440000,1550000,182,EMEA,James Patel,Closed Won
+CloudSync Basic,Cloud Storage,299,85000,92000,98000,115000,390000,1303,APAC,Mei Lin,Closed Won
+AI Analytics Platform,AI/ML,24000,180000,240000,310000,390000,1120000,46,North America,Alex Torres,Closed Won
+SecureShield Enterprise,Cybersecurity,15000,210000,230000,290000,350000,1080000,72,EMEA,Raj Mehta,Closed Won
+SmartDesk HRMS,HR Software,4500,120000,145000,160000,182000,607000,134,APAC,Linda Zhao,Closed Won
+IntegratePro,Integration Platform,9800,95000,120000,145000,170000,530000,54,North America,Tom Brady,Closed Won
+Compliance Manager,Regulatory Tech,11200,75000,88000,102000,125000,390000,34,EMEA,Sofia Rossi,Negotiation
+FlowDesk Automation,Workflow,3200,55000,62000,74000,89000,280000,87,APAC,Hiroshi Tanaka,Closed Won
+BI Dashboard Suite,Business Intelligence,6700,145000,162000,188000,210000,705000,105,North America,Emma Wilson,Closed Won
+LearningHub LMS,EdTech,2100,38000,45000,52000,68000,203000,96,Global,Michael Brown,Closed Won
+VoiceAssist IVR,Telecommunications,7400,28000,35000,44000,58000,165000,22,North America,Jessica Lee,Proposal
+InventoryPro,Supply Chain,5600,62000,74000,88000,105000,329000,58,EMEA,Carlos Gomez,Closed Won
+MarketingCloud,Marketing,13500,190000,225000,275000,320000,1010000,74,North America,Rachel Kim,Closed Won
+FieldService360,Field Operations,8200,105000,118000,138000,160000,521000,63,APAC,David Chang,Negotiation
